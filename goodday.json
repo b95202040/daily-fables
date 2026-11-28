@@ -1,26 +1,25 @@
 {
-  "date": "2026-11-28",
-  "display_date": "11/28",
-  "weekday": "星期六",
-  "lunar": "十月二十",
-  "term": "小雪後六日",
-  "wenyan": "宜不見面也掛念",
-  "wenyan_full": "宜不見面也掛念",
-  "quote": "不管是現在還是未來\n我們永遠都是好朋友\n等著瞧吧",
+  "date": "2026-11-29",
+  "display_date": "11/29",
+  "weekday": "星期日",
+  "lunar": "十月廿一",
+  "term": "小雪後七日",
+  "wenyan": "宜交換生命的碎片",
+  "wenyan_full": "宜交換生命的碎片",
+  "quote": "人與人溝通的總和\n就是你的人生紀錄",
   "quote_lines": [
-    "不管是現在還是未來",
-    "我們永遠都是好朋友",
-    "等著瞧吧"
+    "人與人溝通的總和",
+    "就是你的人生紀錄"
   ],
-  "source": "電影《Christopher Robin》",
-  "source_work": "電影《Christopher Robin》",
-  "source_author": "",
+  "source": "小說家／維吉尼亞・伊凡斯《寫信的人》",
+  "source_work": "《寫信的人》",
+  "source_author": "小說家／維吉尼亞・伊凡斯",
   "excerpt": {
-    "hook": "成年人的友誼是，我們各自奔波，但依然不錯過彼此的故事",
-    "teaser": "最近滑到一則讓我很有共鳴帖文"
+    "hook": "人類發明了這麼多方便聯絡彼此的方式，但是人與人之間，有更容易把想說的話說完嗎？",
+    "teaser": "今天的好日曆"
   },
-  "ig_url": "https://www.instagram.com/p/DgQz5trmTjr/",
+  "ig_url": "https://www.instagram.com/p/DgTYr6DmTLA/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-11-28T07:01:11+08:00"
+  "updated": "2026-11-29T07:01:10+08:00"
 }
