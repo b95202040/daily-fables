@@ -1,25 +1,26 @@
 {
-  "date": "2026-11-29",
-  "display_date": "11/29",
-  "weekday": "星期日",
-  "lunar": "十月廿一",
-  "term": "小雪後七日",
-  "wenyan": "宜交換生命的碎片",
-  "wenyan_full": "宜交換生命的碎片",
-  "quote": "人與人溝通的總和\n就是你的人生紀錄",
+  "date": "2026-11-30",
+  "display_date": "11/30",
+  "weekday": "星期一",
+  "lunar": "十月廿二",
+  "term": "小雪後八日",
+  "wenyan": "宜笑著和十一月說再見",
+  "wenyan_full": "宜笑著和十一月說再見",
+  "quote": "你值得為自己走過的路\n以及一路上應對這一切的方式\n感到無比驕傲",
   "quote_lines": [
-    "人與人溝通的總和",
-    "就是你的人生紀錄"
+    "你值得為自己走過的路",
+    "以及一路上應對這一切的方式",
+    "感到無比驕傲"
   ],
-  "source": "小說家／維吉尼亞・伊凡斯《寫信的人》",
-  "source_work": "《寫信的人》",
-  "source_author": "小說家／維吉尼亞・伊凡斯",
+  "source": "@calendar.tw",
+  "source_work": "",
+  "source_author": "@calendar.tw",
   "excerpt": {
-    "hook": "人類發明了這麼多方便聯絡彼此的方式，但是人與人之間，有更容易把想說的話說完嗎？",
-    "teaser": "今天的好日曆"
+    "hook": "",
+    "teaser": ""
   },
   "ig_url": "https://www.instagram.com/p/DgTYr6DmTLA/",
-  "ig_matched": true,
+  "ig_matched": false,
   "is_today": true,
-  "updated": "2026-11-29T07:01:10+08:00"
+  "updated": "2026-11-30T07:03:11+08:00"
 }
