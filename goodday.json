@@ -1,26 +1,25 @@
 {
-  "date": "2026-12-01",
-  "display_date": "12/1",
-  "weekday": "星期二",
-  "lunar": "十月廿三",
-  "term": "小雪後九日",
-  "wenyan": "宜我可以的",
-  "wenyan_full": "宜我可以的",
-  "quote": "就算有時候，覺得天好像要塌下來了\n也千萬別放棄\n因為每一天⋯⋯都是新的一天！",
+  "date": "2026-12-02",
+  "display_date": "12/2",
+  "weekday": "星期三",
+  "lunar": "十月廿四",
+  "term": "小雪後十日",
+  "wenyan": "宜你是我的此生幸運",
+  "wenyan_full": "宜你是我的此生幸運",
+  "quote": "自我學會走路以來的每一步\n都是為了走向你",
   "quote_lines": [
-    "就算有時候，覺得天好像要塌下來了",
-    "也千萬別放棄",
-    "因為每一天⋯⋯都是新的一天！"
+    "自我學會走路以來的每一步",
+    "都是為了走向你"
   ],
-  "source": "動畫電影《Chicken Little》",
-  "source_work": "動畫電影《Chicken Little》",
-  "source_author": "",
+  "source": "小說家／尼可拉斯・史派克《瓶中信》",
+  "source_work": "《瓶中信》",
+  "source_author": "小說家／尼可拉斯・史派克",
   "excerpt": {
-    "hook": "〈週二樹洞信箱〉先想好最壞情況的悲觀，可能是你為了保護自己的方式；但也別忘了提醒自己練習看向好的那一邊",
-    "teaser": "今天的週二樹洞信箱"
+    "hook": "〈週三告白日〉謝謝你，在我單調的生命背景上，撒下了這麼多彩色的讚美",
+    "teaser": "從小到大"
   },
-  "ig_url": "https://www.instagram.com/p/DgYiUlBmc8e/",
+  "ig_url": "https://www.instagram.com/p/DgbHFNuGQBP/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-01T07:01:12+08:00"
+  "updated": "2026-12-02T07:01:12+08:00"
 }
