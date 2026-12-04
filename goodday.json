@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-04",
-  "display_date": "12/4",
-  "weekday": "星期五",
-  "lunar": "十月廿六",
-  "term": "小雪後十二日",
-  "wenyan": "宜當彼此的好天氣",
-  "wenyan_full": "宜當彼此的好天氣",
-  "quote": "不管今天充滿了多少煩惱\n只要有你在，我就還有微笑的理由",
+  "date": "2026-12-05",
+  "display_date": "12/5",
+  "weekday": "星期六",
+  "lunar": "十月廿七",
+  "term": "小雪後十三日",
+  "wenyan": "宜找回自己的笑容",
+  "wenyan_full": "宜找回自己的笑容",
+  "quote": "你活著的體驗\n就是你付出注意力的每一件事的總和",
   "quote_lines": [
-    "不管今天充滿了多少煩惱",
-    "只要有你在，我就還有微笑的理由"
+    "你活著的體驗",
+    "就是你付出注意力的每一件事的總和"
   ],
-  "source": "@calendar.tw",
-  "source_work": "",
-  "source_author": "@calendar.tw",
+  "source": "奧利佛・柏克曼《人生 4 千個禮拜》",
+  "source_work": "《人生 4 千個禮拜》",
+  "source_author": "奧利佛・柏克曼",
   "excerpt": {
-    "hook": "〈給週五一首歌的時間〉有些人什麼都不用做，光是待在他／她的身邊，就能讓最糟最糟的日子，變成其實還不錯的一天",
-    "teaser": "你身邊有沒有這樣一個人"
+    "hook": "你把時間留給了哪些人、哪些事，就會成為什麼樣的人",
+    "teaser": "又來到了今年的最後一個月"
   },
-  "ig_url": "https://www.instagram.com/p/DggQrlmGU11/",
+  "ig_url": "https://www.instagram.com/p/Dgi1fbqmUDs/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-04T07:01:11+08:00"
+  "updated": "2026-12-05T07:01:10+08:00"
 }
