@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-06",
-  "display_date": "12/6",
-  "weekday": "星期日",
-  "lunar": "十月廿八",
-  "term": "小雪後十四日",
-  "wenyan": "宜存一點冬日暖陽",
-  "wenyan_full": "宜存一點冬日暖陽",
-  "quote": "此刻的生機\n會滋養往後的歲月",
+  "date": "2026-12-07",
+  "display_date": "12/7",
+  "weekday": "星期一",
+  "lunar": "十月廿九",
+  "term": "大雪",
+  "wenyan": "宜先顧好現在",
+  "wenyan_full": "宜先顧好現在",
+  "quote": "未來是可以改變的\n命運應該由你自己來開創",
   "quote_lines": [
-    "此刻的生機",
-    "會滋養往後的歲月"
+    "未來是可以改變的",
+    "命運應該由你自己來開創"
   ],
-  "source": "詩人／威廉・華茲華斯《丁登寺》",
-  "source_work": "《丁登寺》",
-  "source_author": "詩人／威廉・華茲華斯",
+  "source": "《蠟筆小新》電影版",
+  "source_work": "《蠟筆小新》電影版",
+  "source_author": "",
   "excerpt": {
-    "hook": "趁著冬天的太陽還暖，出門曬一曬自己吧，那些光的觸感，都將會是未來寒冷時，最想念的溫度",
-    "teaser": "這幾天的大太陽"
+    "hook": "你現在正在擔心的最壞的事情，其實呀，大部分都不會真的發生喔！所以先把眼前能做的事情照顧好，這樣就已經是為自己的人生負責了",
+    "teaser": "也許是明天要交的報告最後一段還卡著"
   },
-  "ig_url": "https://www.instagram.com/p/DglaSwKGUAE/",
+  "ig_url": "https://www.instagram.com/p/Dgn_C2Lmf2o/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-06T07:01:13+08:00"
+  "updated": "2026-12-07T07:01:11+08:00"
 }
