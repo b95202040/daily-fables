@@ -1,25 +1,26 @@
 {
-  "date": "2026-12-07",
-  "display_date": "12/7",
-  "weekday": "星期一",
-  "lunar": "十月廿九",
-  "term": "大雪",
-  "wenyan": "宜先顧好現在",
-  "wenyan_full": "宜先顧好現在",
-  "quote": "未來是可以改變的\n命運應該由你自己來開創",
+  "date": "2026-12-08",
+  "display_date": "12/8",
+  "weekday": "星期二",
+  "lunar": "十月三十",
+  "term": "大雪後一日",
+  "wenyan": "宜一切都在變好中",
+  "wenyan_full": "宜一切都在變好中",
+  "quote": "這世界繼續運轉著\n請你每天也試著往前\n一步兩步都沒關係",
   "quote_lines": [
-    "未來是可以改變的",
-    "命運應該由你自己來開創"
+    "這世界繼續運轉著",
+    "請你每天也試著往前",
+    "一步兩步都沒關係"
   ],
-  "source": "《蠟筆小新》電影版",
-  "source_work": "《蠟筆小新》電影版",
-  "source_author": "",
+  "source": "林晨曦（許瑋甯 飾）影集《她和她的她》",
+  "source_work": "影集《她和她的她》",
+  "source_author": "林晨曦（許瑋甯 飾）",
   "excerpt": {
-    "hook": "你現在正在擔心的最壞的事情，其實呀，大部分都不會真的發生喔！所以先把眼前能做的事情照顧好，這樣就已經是為自己的人生負責了",
-    "teaser": "也許是明天要交的報告最後一段還卡著"
+    "hook": "〈週二樹洞信箱〉還沒走出來，也完全沒關係的；在那些好好壞壞的日子裡，一直在慢慢前進的你，真的已經很了不起了",
+    "teaser": "「親愛的樹洞，謝謝你聽我說"
   },
-  "ig_url": "https://www.instagram.com/p/Dgn_C2Lmf2o/",
+  "ig_url": "https://www.instagram.com/p/Dgqj3o5GBWN/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-07T07:01:11+08:00"
+  "updated": "2026-12-08T07:01:09+08:00"
 }
