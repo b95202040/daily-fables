@@ -1,26 +1,25 @@
 {
-  "date": "2026-12-08",
-  "display_date": "12/8",
-  "weekday": "星期二",
-  "lunar": "十月三十",
-  "term": "大雪後一日",
-  "wenyan": "宜一切都在變好中",
-  "wenyan_full": "宜一切都在變好中",
-  "quote": "這世界繼續運轉著\n請你每天也試著往前\n一步兩步都沒關係",
+  "date": "2026-12-09",
+  "display_date": "12/9",
+  "weekday": "星期三",
+  "lunar": "冬月初一",
+  "term": "大雪後二日",
+  "wenyan": "宜過來抱一下",
+  "wenyan_full": "宜過來抱一下",
+  "quote": "只要相擁入懷\n就能洗刷彼此一天的疲憊",
   "quote_lines": [
-    "這世界繼續運轉著",
-    "請你每天也試著往前",
-    "一步兩步都沒關係"
+    "只要相擁入懷",
+    "就能洗刷彼此一天的疲憊"
   ],
-  "source": "林晨曦（許瑋甯 飾）影集《她和她的她》",
-  "source_work": "影集《她和她的她》",
-  "source_author": "林晨曦（許瑋甯 飾）",
+  "source": "韓劇《金祕書為何那樣》",
+  "source_work": "韓劇《金祕書為何那樣》",
+  "source_author": "",
   "excerpt": {
-    "hook": "〈週二樹洞信箱〉還沒走出來，也完全沒關係的；在那些好好壞壞的日子裡，一直在慢慢前進的你，真的已經很了不起了",
-    "teaser": "「親愛的樹洞，謝謝你聽我說"
+    "hook": "〈週三告白日〉平凡也好、精彩也好；笑著也好、哭著也好。我的懷抱，都在這裡只為了你準備好",
+    "teaser": "我常常覺得自己的一天"
   },
-  "ig_url": "https://www.instagram.com/p/Dgqj3o5GBWN/",
+  "ig_url": "https://www.instagram.com/p/DgtIlWFGasP/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-08T07:01:09+08:00"
+  "updated": "2026-12-09T07:01:13+08:00"
 }
