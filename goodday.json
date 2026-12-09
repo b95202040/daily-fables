@@ -1,25 +1,26 @@
 {
-  "date": "2026-12-09",
-  "display_date": "12/9",
-  "weekday": "星期三",
-  "lunar": "冬月初一",
-  "term": "大雪後二日",
-  "wenyan": "宜過來抱一下",
-  "wenyan_full": "宜過來抱一下",
-  "quote": "只要相擁入懷\n就能洗刷彼此一天的疲憊",
+  "date": "2026-12-10",
+  "display_date": "12/10",
+  "weekday": "星期四",
+  "lunar": "冬月初二",
+  "term": "大雪後三日",
+  "wenyan": "忌隨煩惱蔓延",
+  "wenyan_full": "忌隨煩惱蔓延",
+  "quote": "當看不清前路的時候\n我們還能做的\n就是一次踏出眼前的一步",
   "quote_lines": [
-    "只要相擁入懷",
-    "就能洗刷彼此一天的疲憊"
+    "當看不清前路的時候",
+    "我們還能做的",
+    "就是一次踏出眼前的一步"
   ],
-  "source": "韓劇《金祕書為何那樣》",
-  "source_work": "韓劇《金祕書為何那樣》",
+  "source": "影集《實習醫生》",
+  "source_work": "影集《實習醫生》",
   "source_author": "",
   "excerpt": {
-    "hook": "〈週三告白日〉平凡也好、精彩也好；笑著也好、哭著也好。我的懷抱，都在這裡只為了你準備好",
-    "teaser": "我常常覺得自己的一天"
+    "hook": "〈週四，我們聊聊人生〉你沒辦法控制人生中的風風雨雨，唯一能做的，是練習在混亂中掌好舵，繼續向著希望前進",
+    "teaser": "隨著時間來到了年末"
   },
-  "ig_url": "https://www.instagram.com/p/DgtIlWFGasP/",
+  "ig_url": "https://www.instagram.com/p/DgvtaY8mUOy/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-09T07:01:13+08:00"
+  "updated": "2026-12-10T07:01:07+08:00"
 }
