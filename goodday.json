@@ -1,26 +1,25 @@
 {
-  "date": "2026-12-13",
-  "display_date": "12/13",
-  "weekday": "星期日",
-  "lunar": "冬月初五",
-  "term": "大雪後六日",
-  "wenyan": "宜為自己充電",
-  "wenyan_full": "宜為自己充電",
-  "quote": "目標會為你指出前方\n但你替自己準備好的補給\n才是能撐著你一直一直跑下去的能量",
+  "date": "2026-12-14",
+  "display_date": "12/14",
+  "weekday": "星期一",
+  "lunar": "冬月初六",
+  "term": "大雪後七日",
+  "wenyan": "宜看見自己的厲害",
+  "wenyan_full": "宜看見自己的厲害",
+  "quote": "拼命累積起來的東西\n絕對不會背叛自己",
   "quote_lines": [
-    "目標會為你指出前方",
-    "但你替自己準備好的補給",
-    "才是能撐著你一直一直跑下去的能量"
+    "拼命累積起來的東西",
+    "絕對不會背叛自己"
   ],
-  "source": "Betery 好能補給×好日曆",
-  "source_work": "",
-  "source_author": "Betery 好能補給×好日曆",
+  "source": "費倫動畫《葬送的芙莉蓮》",
+  "source_work": "動畫《葬送的芙莉蓮》",
+  "source_author": "費倫",
   "excerpt": {
-    "hook": "〈Betery×好日曆〉正在為了人生努力的你，可別等到撐不住了，才想起來要照顧自己",
-    "teaser": "每年到了 12 月"
+    "hook": "現在的你，早就已經長成了小時候眼中，那個什麼都難不倒、什麼都會的厲害大人了喔！",
+    "teaser": "還記得小時候"
   },
-  "ig_url": "https://www.instagram.com/p/Dg3bw0Lk9Ry/",
+  "ig_url": "https://www.instagram.com/p/Dg6AjRGE0X0/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-13T07:01:14+08:00"
+  "updated": "2026-12-14T07:01:12+08:00"
 }
