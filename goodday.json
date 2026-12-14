@@ -1,25 +1,27 @@
 {
-  "date": "2026-12-14",
-  "display_date": "12/14",
-  "weekday": "星期一",
-  "lunar": "冬月初六",
-  "term": "大雪後七日",
-  "wenyan": "宜看見自己的厲害",
-  "wenyan_full": "宜看見自己的厲害",
-  "quote": "拼命累積起來的東西\n絕對不會背叛自己",
+  "date": "2026-12-15",
+  "display_date": "12/15",
+  "weekday": "星期二",
+  "lunar": "冬月初七",
+  "term": "大雪後八日",
+  "wenyan": "宜分享你的喜怒哀樂",
+  "wenyan_full": "宜分享你的喜怒哀樂",
+  "quote": "我認為的好朋友\n不是面對難關就手牽手逃跑\n而是直到最後\n都會激勵對方你做得到的人",
   "quote_lines": [
-    "拼命累積起來的東西",
-    "絕對不會背叛自己"
+    "我認為的好朋友",
+    "不是面對難關就手牽手逃跑",
+    "而是直到最後",
+    "都會激勵對方你做得到的人"
   ],
-  "source": "費倫動畫《葬送的芙莉蓮》",
-  "source_work": "動畫《葬送的芙莉蓮》",
-  "source_author": "費倫",
+  "source": "李道漢韓劇《不可能的婚禮》",
+  "source_work": "韓劇《不可能的婚禮》",
+  "source_author": "李道漢",
   "excerpt": {
-    "hook": "現在的你，早就已經長成了小時候眼中，那個什麼都難不倒、什麼都會的厲害大人了喔！",
-    "teaser": "還記得小時候"
+    "hook": "〈週二樹洞信箱〉你陪朋友走過的每一次低潮，他們都記得；所以你的失落，也請放心交給他們吧",
+    "teaser": "「親愛的樹洞，謝謝你聽我說"
   },
-  "ig_url": "https://www.instagram.com/p/Dg6AjRGE0X0/",
+  "ig_url": "https://www.instagram.com/p/Dg8lZMGmQmX/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-14T07:01:12+08:00"
+  "updated": "2026-12-15T07:01:11+08:00"
 }
