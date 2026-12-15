@@ -1,27 +1,25 @@
 {
-  "date": "2026-12-15",
-  "display_date": "12/15",
-  "weekday": "星期二",
-  "lunar": "冬月初七",
-  "term": "大雪後八日",
-  "wenyan": "宜分享你的喜怒哀樂",
-  "wenyan_full": "宜分享你的喜怒哀樂",
-  "quote": "我認為的好朋友\n不是面對難關就手牽手逃跑\n而是直到最後\n都會激勵對方你做得到的人",
+  "date": "2026-12-16",
+  "display_date": "12/16",
+  "weekday": "星期三",
+  "lunar": "冬月初八",
+  "term": "大雪後九日",
+  "wenyan": "宜接住每一種樣子的你",
+  "wenyan_full": "宜接住每一種樣子的你",
+  "quote": "我很喜歡你，就是現在這樣的你。\nI like you very much, just as you are.",
   "quote_lines": [
-    "我認為的好朋友",
-    "不是面對難關就手牽手逃跑",
-    "而是直到最後",
-    "都會激勵對方你做得到的人"
+    "我很喜歡你，就是現在這樣的你",
+    "I like you very much, just as you are."
   ],
-  "source": "李道漢韓劇《不可能的婚禮》",
-  "source_work": "韓劇《不可能的婚禮》",
-  "source_author": "李道漢",
+  "source": "電影《BJ 單身日記》",
+  "source_work": "電影《BJ 單身日記》",
+  "source_author": "",
   "excerpt": {
-    "hook": "〈週二樹洞信箱〉你陪朋友走過的每一次低潮，他們都記得；所以你的失落，也請放心交給他們吧",
-    "teaser": "「親愛的樹洞，謝謝你聽我說"
+    "hook": "〈週三告白日〉我們都會有不太好過的時候，幸好在這些時刻，還有彼此可以一起",
+    "teaser": "剛在一起的時候"
   },
-  "ig_url": "https://www.instagram.com/p/Dg8lZMGmQmX/",
+  "ig_url": "https://www.instagram.com/p/Dg_KNrZGSui/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-15T07:01:11+08:00"
+  "updated": "2026-12-16T07:01:10+08:00"
 }
