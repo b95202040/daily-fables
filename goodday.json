@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-16",
-  "display_date": "12/16",
-  "weekday": "星期三",
-  "lunar": "冬月初八",
-  "term": "大雪後九日",
-  "wenyan": "宜接住每一種樣子的你",
-  "wenyan_full": "宜接住每一種樣子的你",
-  "quote": "我很喜歡你，就是現在這樣的你。\nI like you very much, just as you are.",
+  "date": "2026-12-17",
+  "display_date": "12/17",
+  "weekday": "星期四",
+  "lunar": "冬月初九",
+  "term": "大雪後十日",
+  "wenyan": "忌硬撐",
+  "wenyan_full": "忌硬撐",
+  "quote": "說「我辦不到」也沒關係\n說不定這確實不是適合你的道路",
   "quote_lines": [
-    "我很喜歡你，就是現在這樣的你",
-    "I like you very much, just as you are."
+    "說「我辦不到」也沒關係",
+    "說不定這確實不是適合你的道路"
   ],
-  "source": "電影《BJ 單身日記》",
-  "source_work": "電影《BJ 單身日記》",
-  "source_author": "",
+  "source": "禪師／慧敏《不必假裝一切都好》",
+  "source_work": "《不必假裝一切都好》",
+  "source_author": "禪師／慧敏",
   "excerpt": {
-    "hook": "〈週三告白日〉我們都會有不太好過的時候，幸好在這些時刻，還有彼此可以一起",
-    "teaser": "剛在一起的時候"
+    "hook": "〈週四，我們聊聊人生〉偶爾會想放棄，並不代表你是軟弱的；只是要先分清楚，你需要的是喘一口氣，還是換一個方向",
+    "teaser": "你一定也有那種不想起床的時候"
   },
-  "ig_url": "https://www.instagram.com/p/Dg_KNrZGSui/",
+  "ig_url": "https://www.instagram.com/p/DhBu8kMGVSF/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-16T07:01:10+08:00"
+  "updated": "2026-12-17T07:01:12+08:00"
 }
