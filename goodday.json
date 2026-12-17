@@ -1,25 +1,26 @@
 {
-  "date": "2026-12-17",
-  "display_date": "12/17",
-  "weekday": "星期四",
-  "lunar": "冬月初九",
-  "term": "大雪後十日",
-  "wenyan": "忌硬撐",
-  "wenyan_full": "忌硬撐",
-  "quote": "說「我辦不到」也沒關係\n說不定這確實不是適合你的道路",
+  "date": "2026-12-18",
+  "display_date": "12/18",
+  "weekday": "星期五",
+  "lunar": "冬月初十",
+  "term": "大雪後十一日",
+  "wenyan": "宜順順利利",
+  "wenyan_full": "宜順順利利",
+  "quote": "儘管去放手一搏吧\n為今天準備了這麼久的你\n所有的好運，一定都會站在你那邊",
   "quote_lines": [
-    "說「我辦不到」也沒關係",
-    "說不定這確實不是適合你的道路"
+    "儘管去放手一搏吧",
+    "為今天準備了這麼久的你",
+    "所有的好運，一定都會站在你那邊"
   ],
-  "source": "禪師／慧敏《不必假裝一切都好》",
-  "source_work": "《不必假裝一切都好》",
-  "source_author": "禪師／慧敏",
+  "source": "@calendar.tw",
+  "source_work": "",
+  "source_author": "@calendar.tw",
   "excerpt": {
-    "hook": "〈週四，我們聊聊人生〉偶爾會想放棄，並不代表你是軟弱的；只是要先分清楚，你需要的是喘一口氣，還是換一個方向",
-    "teaser": "你一定也有那種不想起床的時候"
+    "hook": "〈給週五一首歌的時間〉不管今天要面對的是什麼，都祝福你順利、成功、心想事成",
+    "teaser": "這個禮拜的好日曆"
   },
-  "ig_url": "https://www.instagram.com/p/DhBu8kMGVSF/",
+  "ig_url": "https://www.instagram.com/p/DhETv79mWgv/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-17T07:01:12+08:00"
+  "updated": "2026-12-18T07:01:09+08:00"
 }
