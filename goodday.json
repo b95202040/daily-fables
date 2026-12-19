@@ -1,26 +1,25 @@
 {
-  "date": "2026-12-19",
-  "display_date": "12/19",
-  "weekday": "星期六",
-  "lunar": "冬月十一",
-  "term": "大雪後十二日",
-  "wenyan": "宜練習放手",
-  "wenyan_full": "宜練習放手",
-  "quote": "把執念拋在腦後\n讓自己身陷負面模式的次數越來越少\n時間越來越短",
+  "date": "2026-12-20",
+  "display_date": "12/20",
+  "weekday": "星期日",
+  "lunar": "冬月十二",
+  "term": "大雪後十三日",
+  "wenyan": "宜真的下次約",
+  "wenyan_full": "宜真的下次約",
+  "quote": "不管有多久沒聚、各自有多忙\n我們身邊的位置，永遠保留給你",
   "quote_lines": [
-    "把執念拋在腦後",
-    "讓自己身陷負面模式的次數越來越少",
-    "時間越來越短"
+    "不管有多久沒聚、各自有多忙",
+    "我們身邊的位置，永遠保留給你"
   ],
-  "source": "比約恩．納提科．林德布勞《張開的手》",
-  "source_work": "《張開的手》",
-  "source_author": "比約恩．納提科．林德布勞",
+  "source": "@calendar.tw",
+  "source_work": "",
+  "source_author": "@calendar.tw",
   "excerpt": {
-    "hook": "有些事，就不必再勉強了；光是理解目前的生活並不是人生的全部，就能讓我們多一點選擇的空間",
-    "teaser": "早安，我是今天的客座文章作者，聽思"
+    "hook": "每一次問你「那天有沒有空？」\n除了想知道你的時間\n其實也想讓你知道，我們很想你",
+    "teaser": "前天才在好日曆上"
   },
-  "ig_url": "https://www.instagram.com/p/DhG4nRSmAYp/",
+  "ig_url": "https://www.instagram.com/p/DhJdVU_GeKH/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-19T07:01:10+08:00"
+  "updated": "2026-12-20T07:01:07+08:00"
 }
