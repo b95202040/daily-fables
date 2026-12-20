@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-20",
-  "display_date": "12/20",
-  "weekday": "星期日",
-  "lunar": "冬月十二",
-  "term": "大雪後十三日",
-  "wenyan": "宜真的下次約",
-  "wenyan_full": "宜真的下次約",
-  "quote": "不管有多久沒聚、各自有多忙\n我們身邊的位置，永遠保留給你",
+  "date": "2026-12-21",
+  "display_date": "12/21",
+  "weekday": "星期一",
+  "lunar": "冬月十三",
+  "term": "大雪後十四日",
+  "wenyan": "宜每一步都算數",
+  "wenyan_full": "宜每一步都算數",
+  "quote": "我的未來不是夢 我認真的過每一分鐘\n我的未來不是夢 我的心跟著希望在動",
   "quote_lines": [
-    "不管有多久沒聚、各自有多忙",
-    "我們身邊的位置，永遠保留給你"
+    "我的未來不是夢 我認真的過每一分鐘",
+    "我的未來不是夢 我的心跟著希望在動"
   ],
-  "source": "@calendar.tw",
-  "source_work": "",
-  "source_author": "@calendar.tw",
+  "source": "張雨生〈我的未來不是夢〉",
+  "source_work": "〈我的未來不是夢〉",
+  "source_author": "張雨生",
   "excerpt": {
-    "hook": "每一次問你「那天有沒有空？」\n除了想知道你的時間\n其實也想讓你知道，我們很想你",
-    "teaser": "前天才在好日曆上"
+    "hook": "你其實一直都有在往前進，只是過去太習慣用完成了沒，來衡量自己努力的結果而已",
+    "teaser": "你上一次在下班之後"
   },
-  "ig_url": "https://www.instagram.com/p/DhJdVU_GeKH/",
+  "ig_url": "https://www.instagram.com/p/DhMCIRRGZha/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-20T07:01:07+08:00"
+  "updated": "2026-12-21T07:15:11+08:00"
 }
