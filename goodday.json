@@ -1,25 +1,26 @@
 {
-  "date": "2026-12-21",
-  "display_date": "12/21",
-  "weekday": "星期一",
-  "lunar": "冬月十三",
-  "term": "大雪後十四日",
-  "wenyan": "宜每一步都算數",
-  "wenyan_full": "宜每一步都算數",
-  "quote": "我的未來不是夢 我認真的過每一分鐘\n我的未來不是夢 我的心跟著希望在動",
+  "date": "2026-12-22",
+  "display_date": "12/22",
+  "weekday": "星期二",
+  "lunar": "冬月十四",
+  "term": "冬至",
+  "wenyan": "宜遺憾",
+  "wenyan_full": "宜遺憾",
+  "quote": "如果你喜歡的人能帶給你前進的動力\n即便不能在一起也是值得的\n或許那才是真正的喜歡",
   "quote_lines": [
-    "我的未來不是夢 我認真的過每一分鐘",
-    "我的未來不是夢 我的心跟著希望在動"
+    "如果你喜歡的人能帶給你前進的動力",
+    "即便不能在一起也是值得的",
+    "或許那才是真正的喜歡"
   ],
-  "source": "張雨生〈我的未來不是夢〉",
-  "source_work": "〈我的未來不是夢〉",
-  "source_author": "張雨生",
+  "source": "電影《初戀那件小事》",
+  "source_work": "電影《初戀那件小事》",
+  "source_author": "",
   "excerpt": {
-    "hook": "你其實一直都有在往前進，只是過去太習慣用完成了沒，來衡量自己努力的結果而已",
-    "teaser": "你上一次在下班之後"
+    "hook": "〈週二樹洞信箱〉正是因為付出了很多很多的喜歡，所以你才要更珍惜自己。",
+    "teaser": "「親愛的樹洞，謝謝你聽我說"
   },
-  "ig_url": "https://www.instagram.com/p/DhMCIRRGZha/",
+  "ig_url": "https://www.instagram.com/p/DhOm-yzmb41/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-21T07:15:11+08:00"
+  "updated": "2026-12-22T07:01:11+08:00"
 }
