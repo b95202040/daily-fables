@@ -1,26 +1,25 @@
 {
-  "date": "2026-12-22",
-  "display_date": "12/22",
-  "weekday": "星期二",
-  "lunar": "冬月十四",
-  "term": "冬至",
-  "wenyan": "宜遺憾",
-  "wenyan_full": "宜遺憾",
-  "quote": "如果你喜歡的人能帶給你前進的動力\n即便不能在一起也是值得的\n或許那才是真正的喜歡",
+  "date": "2026-12-23",
+  "display_date": "12/23",
+  "weekday": "星期三",
+  "lunar": "冬月十五",
+  "term": "冬至後一日",
+  "wenyan": "宜你最珍貴",
+  "wenyan_full": "宜你最珍貴",
+  "quote": "我看過很多星星\n但在我眼裡，沒有一顆像你",
   "quote_lines": [
-    "如果你喜歡的人能帶給你前進的動力",
-    "即便不能在一起也是值得的",
-    "或許那才是真正的喜歡"
+    "我看過很多星星",
+    "但在我眼裡，沒有一顆像你"
   ],
-  "source": "電影《初戀那件小事》",
-  "source_work": "電影《初戀那件小事》",
-  "source_author": "",
+  "source": "大英博物館藏戒指刻字",
+  "source_work": "",
+  "source_author": "大英博物館藏戒指刻字",
   "excerpt": {
-    "hook": "〈週二樹洞信箱〉正是因為付出了很多很多的喜歡，所以你才要更珍惜自己。",
-    "teaser": "「親愛的樹洞，謝謝你聽我說"
+    "hook": "〈週三告白日〉是那些我們共度的生命，造就了唯一的、最珍貴的、沒人能取代的、獨一無二的你和我",
+    "teaser": "其實我們都很需要"
   },
-  "ig_url": "https://www.instagram.com/p/DhOm-yzmb41/",
+  "ig_url": "https://www.instagram.com/p/DhRLyTYGaxr/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-22T07:01:11+08:00"
+  "updated": "2026-12-23T07:01:11+08:00"
 }
