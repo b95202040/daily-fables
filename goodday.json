@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-23",
-  "display_date": "12/23",
-  "weekday": "星期三",
-  "lunar": "冬月十五",
-  "term": "冬至後一日",
-  "wenyan": "宜你最珍貴",
-  "wenyan_full": "宜你最珍貴",
-  "quote": "我看過很多星星\n但在我眼裡，沒有一顆像你",
+  "date": "2026-12-24",
+  "display_date": "12/24",
+  "weekday": "星期四",
+  "lunar": "冬月十六",
+  "term": "冬至後二日",
+  "wenyan": "宜平平安安",
+  "wenyan_full": "宜平平安安",
+  "quote": "我們每個人生命中都有一些特別的人\n是他們的愛，成就了今天的我們",
   "quote_lines": [
-    "我看過很多星星",
-    "但在我眼裡，沒有一顆像你"
+    "我們每個人生命中都有一些特別的人",
+    "是他們的愛，成就了今天的我們"
   ],
-  "source": "@calendar.tw",
+  "source": "節目主持人／Fred Rogers",
   "source_work": "",
-  "source_author": "@calendar.tw",
+  "source_author": "節目主持人／Fred Rogers",
   "excerpt": {
-    "hook": "〈週三告白日〉是那些我們共度的生命，造就了唯一的、最珍貴的、沒人能取代的、獨一無二的你和我",
-    "teaser": "其實我們都很需要"
+    "hook": "在你開始記得這個世界之前，其實呀，已經有人深深地愛著你好幾年了喔！",
+    "teaser": "幾個禮拜前，在一個聚會的席間"
   },
-  "ig_url": "https://www.instagram.com/p/DhRLyTYGaxr/",
+  "ig_url": "https://www.instagram.com/p/DhTwjNcGfNu/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-23T12:30:11+08:00"
+  "updated": "2026-12-24T07:01:13+08:00"
 }
