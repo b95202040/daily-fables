@@ -1,25 +1,26 @@
 {
-  "date": "2026-12-24",
-  "display_date": "12/24",
-  "weekday": "星期四",
-  "lunar": "冬月十六",
-  "term": "冬至後二日",
-  "wenyan": "宜平平安安",
-  "wenyan_full": "宜平平安安",
-  "quote": "我們每個人生命中都有一些特別的人\n是他們的愛，成就了今天的我們",
+  "date": "2026-12-25",
+  "display_date": "12/25",
+  "weekday": "星期五",
+  "lunar": "冬月十七",
+  "term": "冬至後三日",
+  "wenyan": "宜小小的耶誕快樂",
+  "wenyan_full": "宜小小的耶誕快樂",
+  "quote": "就算很輕、很微弱，那都沒關係\n一份心願，只要足夠照亮向前的一小步路\n其實就已經很了不起了喔",
   "quote_lines": [
-    "我們每個人生命中都有一些特別的人",
-    "是他們的愛，成就了今天的我們"
+    "就算很輕、很微弱，那都沒關係",
+    "一份心願，只要足夠照亮向前的一小步路",
+    "其實就已經很了不起了喔"
   ],
-  "source": "節目主持人／Fred Rogers",
+  "source": "@calendar.tw",
   "source_work": "",
-  "source_author": "節目主持人／Fred Rogers",
+  "source_author": "@calendar.tw",
   "excerpt": {
-    "hook": "在你開始記得這個世界之前，其實呀，已經有人深深地愛著你好幾年了喔！",
-    "teaser": "幾個禮拜前，在一個聚會的席間"
+    "hook": "〈給週五一首歌的時間〉在這個紛紛擾擾，彷彿什麼都不能控制的年代裡，祝你有一個小小的、一切都剛剛好的耶誕快樂",
+    "teaser": "今天想放給你聽的歌是"
   },
-  "ig_url": "https://www.instagram.com/p/DhTwjNcGfNu/",
+  "ig_url": "https://www.instagram.com/p/DhWVUW9mcYM/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-24T07:01:13+08:00"
+  "updated": "2026-12-25T07:01:13+08:00"
 }
