@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-25",
-  "display_date": "12/25",
-  "weekday": "星期五",
-  "lunar": "冬月十七",
-  "term": "冬至後三日",
-  "wenyan": "宜小小的耶誕快樂",
-  "wenyan_full": "宜小小的耶誕快樂",
-  "quote": "就算很輕、很微弱，那都沒關係\n一份心願，只要足夠照亮向前的一小步路\n其實就已經很了不起了喔",
+  "date": "2026-12-26",
+  "display_date": "12/26",
+  "weekday": "星期六",
+  "lunar": "冬月十八",
+  "term": "冬至後四日",
+  "wenyan": "宜多多嘗試",
+  "wenyan_full": "宜多多嘗試",
+  "quote": "不要把自己框在舒適圈裡\n因為生命的意義\n正是出外探索與體驗",
   "quote_lines": [
-    "就算很輕、很微弱，那都沒關係",
-    "一份心願，只要足夠照亮向前的一小步路",
-    "其實就已經很了不起了喔"
+    "不要把自己框在舒適圈裡",
+    "因為生命的意義",
+    "正是出外探索與體驗"
   ],
-  "source": "@calendar.tw",
-  "source_work": "",
-  "source_author": "@calendar.tw",
+  "source": "電影《白日夢冒險王》",
+  "source_work": "電影《白日夢冒險王》",
+  "source_author": "",
   "excerpt": {
-    "hook": "〈給週五一首歌的時間〉在這個紛紛擾擾，彷彿什麼都不能控制的年代裡，祝你有一個小小的、一切都剛剛好的耶誕快樂",
-    "teaser": "今天想放給你聽的歌是"
+    "hook": "面對不知道的將來，你可以害怕、可以很慢、可以只做一點點；就是別讓它永遠都活在你的想像裡，成為將來不知道結果的後悔",
+    "teaser": "即將迎接 2027 的這一刻"
   },
-  "ig_url": "https://www.instagram.com/p/DhWVUW9mcYM/",
+  "ig_url": "https://www.instagram.com/p/DhY6HnFGeH9/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-25T07:01:13+08:00"
+  "updated": "2026-12-26T07:01:11+08:00"
 }
