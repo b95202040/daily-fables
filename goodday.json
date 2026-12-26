@@ -1,26 +1,25 @@
 {
-  "date": "2026-12-26",
-  "display_date": "12/26",
-  "weekday": "星期六",
-  "lunar": "冬月十八",
-  "term": "冬至後四日",
-  "wenyan": "宜多多嘗試",
-  "wenyan_full": "宜多多嘗試",
-  "quote": "不要把自己框在舒適圈裡\n因為生命的意義\n正是出外探索與體驗",
+  "date": "2026-12-27",
+  "display_date": "12/27",
+  "weekday": "星期日",
+  "lunar": "冬月十九",
+  "term": "冬至後五日",
+  "wenyan": "宜冬眠",
+  "wenyan_full": "宜冬眠",
+  "quote": "什麼都不做，真的也沒關係\n人活著，本來就不必非得派上用場",
   "quote_lines": [
-    "不要把自己框在舒適圈裡",
-    "因為生命的意義",
-    "正是出外探索與體驗"
+    "什麼都不做，真的也沒關係",
+    "人活著，本來就不必非得派上用場"
   ],
-  "source": "電影《白日夢冒險王》",
-  "source_work": "電影《白日夢冒險王》",
-  "source_author": "",
+  "source": "出租什麼都不做的人／森本祥司《路透社 專訪（2022-09）》",
+  "source_work": "路透社 專訪（2022-09）",
+  "source_author": "出租什麼都不做的人／森本祥司",
   "excerpt": {
-    "hook": "面對不知道的將來，你可以害怕、可以很慢、可以只做一點點；就是別讓它永遠都活在你的想像裡，成為將來不知道結果的後悔",
-    "teaser": "即將迎接 2027 的這一刻"
+    "hook": "休息就是休息，才不是為了走更長的路",
+    "teaser": "這兩天的台北，變得好冷好冷"
   },
-  "ig_url": "https://www.instagram.com/p/DhY6HnFGeH9/",
+  "ig_url": "https://www.instagram.com/p/Dhbe-IOGapg/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-26T07:01:11+08:00"
+  "updated": "2026-12-27T07:01:12+08:00"
 }
