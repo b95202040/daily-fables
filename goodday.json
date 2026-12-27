@@ -1,25 +1,26 @@
 {
-  "date": "2026-12-27",
-  "display_date": "12/27",
-  "weekday": "星期日",
-  "lunar": "冬月十九",
-  "term": "冬至後五日",
-  "wenyan": "宜冬眠",
-  "wenyan_full": "宜冬眠",
-  "quote": "什麼都不做，真的也沒關係\n人活著，本來就不必非得派上用場",
+  "date": "2026-12-28",
+  "display_date": "12/28",
+  "weekday": "星期一",
+  "lunar": "冬月二十",
+  "term": "冬至後六日",
+  "wenyan": "宜做得到",
+  "wenyan_full": "宜做得到",
+  "quote": "欸你一定會很棒！\n一定還在做你喜歡的事情\n而且一定會很開心",
   "quote_lines": [
-    "什麼都不做，真的也沒關係",
-    "人活著，本來就不必非得派上用場"
+    "欸你一定會很棒！",
+    "一定還在做你喜歡的事情",
+    "而且一定會很開心"
   ],
-  "source": "出租什麼都不做的人／森本祥司《路透社 專訪（2022-09）》",
-  "source_work": "路透社 專訪（2022-09）",
-  "source_author": "出租什麼都不做的人／森本祥司",
+  "source": "演員／張軒睿《Bella 儂儂 專訪（2026-04）》",
+  "source_work": "Bella 儂儂 專訪（2026-04）",
+  "source_author": "演員／張軒睿",
   "excerpt": {
-    "hook": "休息就是休息，才不是為了走更長的路",
-    "teaser": "這兩天的台北，變得好冷好冷"
+    "hook": "不管你的週一再怎麼藍色憂鬱，今年都只剩這最後一個了喔",
+    "teaser": "仔細回想今年的話"
   },
-  "ig_url": "https://www.instagram.com/p/Dhbe-IOGapg/",
+  "ig_url": "https://www.instagram.com/p/DheDw0ymYMB/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-27T07:01:12+08:00"
+  "updated": "2026-12-28T07:01:12+08:00"
 }
