@@ -1,26 +1,27 @@
 {
-  "date": "2026-12-31",
-  "display_date": "12/31",
-  "weekday": "星期四",
-  "lunar": "冬月廿三",
-  "term": "冬至後九日",
-  "wenyan": "宜平凡也很棒的一年",
-  "wenyan_full": "宜平凡也很棒的一年",
-  "quote": "不必攀比、也不用羨慕\n沒有比較差的人生\n只有不一樣的季節",
+  "date": "2027-01-01",
+  "display_date": "1/1",
+  "weekday": "星期五",
+  "lunar": "冬月廿四",
+  "term": "",
+  "wenyan": "宜許願",
+  "wenyan_full": "宜許願",
+  "quote": "從簡單美好的願望，來開始新的一年：\n想讀完幾本書、想學哪道新菜色、\n或是想走上一條完全不一樣的人生道路。\n寫下來，年底的時候我們一起回頭看吧！",
   "quote_lines": [
-    "不必攀比、也不用羨慕",
-    "沒有比較差的人生",
-    "只有不一樣的季節"
+    "從簡單美好的願望，來開始新的一年：",
+    "想讀完幾本書、想學哪道新菜色",
+    "或是想走上一條完全不一樣的人生道路",
+    "寫下來，年底的時候我們一起回頭看吧！"
   ],
-  "source": "@calendar.tw",
-  "source_work": "",
-  "source_author": "@calendar.tw",
+  "source": "好日曆與你的 2027",
+  "source_work": "好日曆與你的 2027",
+  "source_author": "",
   "excerpt": {
-    "hook": "把迎合世界的心力收回來，留給自己，也不為誰的眼光委屈妥協。如果走上的是自己的路，那麼快慢，便都無妨",
-    "teaser": "今年的最後一天"
+    "hook": "願 2027 的每個早晨，在鏡子裡，你都能看見一個真心更喜歡的自己",
+    "teaser": "新年快樂！"
   },
-  "ig_url": "https://www.instagram.com/p/DhlyJbOGZUb/",
+  "ig_url": "https://www.instagram.com/p/DhoW2jvGf9x/",
   "ig_matched": true,
   "is_today": true,
-  "updated": "2026-12-31T07:01:08+08:00"
+  "updated": "2027-01-01T07:01:12+08:00"
 }
